@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Entities/Personne.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Entities/Employe.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Entities/Client.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Entities/Reservation.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Entities/Paiement.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Entities/Hotel.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Entities/Chambre.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Exceptions/reservationExc.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Exceptions/paiementExc.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Exceptions/hotelExc.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Interfaces/Reservable.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/model/Interfaces/Affichable.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/View/ReservationView.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/View/MainView.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/Controller/ClientController.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/Controller/ChambreController.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/Controller/HotelController.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/GestionReservations/src/Controller/ReservationController.java</file>
+        </group>
+    </open-files>
+</project-private>
